@@ -1,6 +1,6 @@
 # Free Monthly Client Report Starter Kit (GA4, Google Ads, Meta Ads)
 
-A blank Excel workbook that adds up your three ad and analytics exports, and a one-page checklist to run before the report goes out. No macros. By TQT Studio.
+A blank Excel workbook that adds up your three ad and analytics exports, and a one-page checklist to run before the report goes out. No macros. By [TQT Studio](https://tqtstudio.pages.dev), where you can also see a sample report and two short guides.
 
 ## Files
 
