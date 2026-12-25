@@ -1,6 +1,17 @@
 # Free Monthly Client Report Starter Kit (GA4, Google Ads, Meta Ads)
 
-A blank Excel workbook that adds up your three ad and analytics exports, and a one-page checklist to run before the report goes out. No macros. By [TQT Studio](https://tqtstudio.pages.dev), where you can also see a sample report and two short guides.
+A blank Excel workbook that adds up your three ad and analytics exports, and a one-page checklist to run before the report goes out. No macros. Built by [TQT Studio](https://tqtstudio.pages.dev), where you can also see the sample PDF report and two short guides.
+
+## Download
+
+- **One-click ZIP:** Download `Client_Report_Starter_Kit_Free.zip` from the latest [GitHub Release](../../releases/latest) (or get it on [Gumroad](https://tqtstudiotools.gumroad.com/l/client-report-starter-kit) at $0+).
+- **Individual files:** Open any file directly from this repository.
+
+## Preview
+
+| Summary sheet (Excel) | 10-point pre-send checklist (PDF) |
+|---|---|
+| ![Excel Summary sheet preview](assets/preview-excel-summary.png) | ![Pre-send checklist PDF preview](assets/preview-checklist.png) |
 
 ## Files
 
@@ -8,7 +19,7 @@ A blank Excel workbook that adds up your three ad and analytics exports, and a o
 |---|---|
 | `Client_Report_Template_blank.xlsx` | Workbook with GA4, Google Ads, Meta Ads and Summary sheets |
 | `Client_Report_Checklist.pdf` | 10 checks: dates, time zones, currency, total rows, Meta results and more |
-| `README.txt` | Setup notes |
+| `LICENSE.txt` | License terms for this free starter kit |
 
 ## Quick use
 
@@ -31,7 +42,7 @@ If your Meta export has a Result indicator column, only purchases, leads, sign-u
 | Invoices and quotes as PDF | No | No | Yes | Yes |
 | Overdue invoice tracker | No | No | Yes | Yes |
 | Email templates | No | No | Yes | Yes |
-| Licence of paid files | n/a | Solo: one person. Agency: one company | One business | One agency |
+| License of paid files | n/a | Solo: one person. Agency: one company | One business | One agency |
 | Get it | [Gumroad](https://tqtstudiotools.gumroad.com/l/client-report-starter-kit) | [Gumroad](https://tqtstudiotools.gumroad.com/l/client-report-builder) | [Gumroad](https://tqtstudiotools.gumroad.com/l/invoice-quote-retainer-kit) | [Gumroad](https://tqtstudiotools.gumroad.com/l/agency-client-ops-bundle) |
 
 ## Tested on
@@ -42,8 +53,8 @@ The paid tools were tested in Chrome and Edge on Windows with sample files. Safa
 
 Email truongtrinhquy@gmail.com. Replies within 2 business days.
 
-## Licence
+## License
 
-Free to use for your own work and your clients' reports, including paid work. You may not resell or republish the files (see `LICENSE.txt`). Paid products are not part of this repository and have their own licences.
+Free to use for your own work and your clients' reports, including paid work. You may not resell or republish the files (see `LICENSE.txt`). Paid products are not part of this repository and have their own licenses.
 
 Google Analytics, Google Ads and Meta Ads are trademarks of their owners. TQT Studio is not affiliated with or endorsed by them.
