@@ -2,6 +2,8 @@
 
 A blank Excel workbook that adds up your three ad and analytics exports, and a one-page checklist to run before the report goes out. No macros. Built by [TQT Studio](https://tqtstudio.pages.dev), where you can also see the sample PDF report and two short guides.
 
+**Prefer a finished PDF?** [Try the report builder free in your browser](https://tqtstudio.pages.dev/try). No sign-up, and your files are not uploaded.
+
 ## Download
 
 - **One-click ZIP:** Download `Client_Report_Starter_Kit_Free.zip` from the latest [GitHub Release](../../releases/latest) (or get it on [Gumroad](https://tqtstudiotools.gumroad.com/l/client-report-starter-kit) at $0+).
